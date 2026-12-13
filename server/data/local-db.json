@@ -1,0 +1,236 @@
+{
+  "users": [
+    {
+      "_id": "6b093fe07186417c3501e40d",
+      "name": "Sarthak Singh",
+      "email": "demo@glbitm.ac.in",
+      "password": "$2a$10$Wm2ppAqQ9ShS1WESpCQHpu7/kNZxEv9nAXlxphAkkki/FFcgSnrZm",
+      "createdAt": "2026-11-27T08:31:28.385Z",
+      "updatedAt": "2026-11-27T08:31:28.385Z"
+    },
+    {
+      "_id": "6b09dd2c57a8f7cdfe1afacb",
+      "name": "Sarthak",
+      "email": "sarthaksinghs475@gmail.com",
+      "password": "$2a$10$ERhJrIPGN1xCjh/bXMB1R.z0otwH38DR8sQi24sFpS2RsCT/glscO",
+      "createdAt": "2026-11-27T19:42:36.761Z",
+      "updatedAt": "2026-11-27T19:42:36.761Z"
+    }
+  ],
+  "resumes": [
+    {
+      "_id": "6b093fe07186417c3501e413",
+      "userId": "6b093fe07186417c3501e40d",
+      "title": "Full Stack Software Engineer — MERN & Cloud",
+      "public": true,
+      "template": "modern",
+      "accent_color": "#2563EB",
+      "professional_summary": "Results-driven Information Technology undergraduate and Full Stack Engineer specializing in React.js, Node.js, Express.js, and MongoDB. Proven track record of architecting AI-integrated SaaS applications, optimizing RESTful API latencies under 55 ms, and deploying fault-tolerant microservices behind Nginx and PM2.",
+      "skills": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "React.js 18",
+        "Node.js",
+        "Express.js",
+        "MongoDB & Mongoose",
+        "Tailwind CSS",
+        "RESTful APIs",
+        "Google Gemini LLM API",
+        "JWT & OAuth2",
+        "Docker & Nginx",
+        "Git & GitHub Actions"
+      ],
+      "personal_info": {
+        "image": "",
+        "full_name": "Sarthak Singh",
+        "profession": "Full Stack Software Engineer",
+        "email": "sarthak.singh@glbitm.ac.in",
+        "phone": "+91 98765 43210",
+        "location": "Greater Noida, Uttar Pradesh",
+        "linkedin": "linkedin.com/in/sarthak-singh-it",
+        "website": "github.com/sarthaksingh-dev"
+      },
+      "experience": [
+        {
+          "_id": "6b093fe07186417c3501e40e",
+          "company": "TechNova Cloud Solutions",
+          "position": "Full Stack Developer Intern",
+          "start_date": "2026-05",
+          "end_date": "2026-08",
+          "description": "• Architected modular React 18 and Express.js dashboard workflows serving 1,200+ active enterprise users, cutting median API response times by 42%.\n• Engineered JWT RBAC authentication guards and indexed MongoDB aggregation pipelines, maintaining 99.9% uptime under burst traffic.\n• Automated CI/CD build verification pipelines using GitHub Actions and Vite bundle code-splitting, reducing initial client payload size by 36%.",
+          "is_current": false
+        },
+        {
+          "_id": "6b093fe07186417c3501e40f",
+          "company": "GLBITM Coding & Innovation Society",
+          "position": "Technical Lead — Web Systems",
+          "start_date": "2025-08",
+          "end_date": "Present",
+          "description": "• Spearheaded technical mentorship for 85+ student developers across full-stack MERN engineering, system design, and OWASP REST security best practices.\n• Orchestrated live hackathon evaluation portal handling 300+ concurrent project submissions with zero downtime.",
+          "is_current": true
+        }
+      ],
+      "project": [
+        {
+          "_id": "6b093fe07186417c3501e410",
+          "name": "Fullstack AI Resume Analyzer",
+          "type": "MERN Stack + Google Gemini AI + ImageKit",
+          "link": "github.com/sarthaksingh-dev/ai-resume-analyzer",
+          "description": "Engineered a cloud-native AI resume builder and ATS compatibility analyzer featuring client-side PDF ingestion, CAR bullet optimization via Gemini LLM, real-time U2-Net portrait background removal, and selectable vector PDF export."
+        },
+        {
+          "_id": "6b093fe07186417c3501e411",
+          "name": "ApnaSamaan Hyperlocal Marketplace",
+          "type": "React.js, Node.js, MongoDB, Socket.io",
+          "link": "github.com/sarthaksingh-dev/apnasamaan",
+          "description": "Built a real-time campus and hyperlocal commerce platform with geospatial inventory search, JWT session management, and instant seller messaging."
+        }
+      ],
+      "education": [
+        {
+          "_id": "6b093fe07186417c3501e412",
+          "institution": "G. L. Bajaj Institute of Technology & Management, Greater Noida",
+          "degree": "Bachelor of Technology (B.Tech)",
+          "field": "Information Technology",
+          "graduation_date": "2027-06",
+          "gpa": "8.74 / 10.0"
+        }
+      ],
+      "createdAt": "2026-11-27T08:31:28.385Z",
+      "updatedAt": "2026-11-27T08:31:28.385Z"
+    },
+    {
+      "_id": "6b093fe07186417c3501e417",
+      "userId": "6b093fe07186417c3501e40d",
+      "title": "Data Science & AI Engineering Profile",
+      "public": false,
+      "template": "classic",
+      "accent_color": "#0F766E",
+      "professional_summary": "Analytical Data Science and Machine Learning enthusiast skilled in Python, Scikit-Learn, PyTorch, and Transformer NLP pipelines. Experienced in building predictive classification models, semantic embedding search engines, and end-to-end automated data pipelines.",
+      "skills": [
+        "Python",
+        "Pandas & NumPy",
+        "Scikit-Learn",
+        "PyTorch",
+        "Sentence-BERT",
+        "SQL & MongoDB",
+        "FastAPI",
+        "Prompt Engineering",
+        "Data Visualization"
+      ],
+      "personal_info": {
+        "image": "",
+        "full_name": "Rahul Kumar",
+        "profession": "Data Science & AI Engineer",
+        "email": "rahul.kumar@glbitm.ac.in",
+        "phone": "+91 98112 34567",
+        "location": "Greater Noida, Uttar Pradesh",
+        "linkedin": "linkedin.com/in/rahul-kumar-ai",
+        "website": "github.com/rahulkumar-ml"
+      },
+      "experience": [
+        {
+          "_id": "6b093fe07186417c3501e414",
+          "company": "DataPulse Analytics Lab",
+          "position": "Machine Learning Research Intern",
+          "start_date": "2026-06",
+          "end_date": "2026-09",
+          "description": "Worked on a machine learning model for customer churn using Python and pandas. Helped clean datasets and improved accuracy for the retention team.",
+          "is_current": false
+        }
+      ],
+      "project": [
+        {
+          "_id": "6b093fe07186417c3501e415",
+          "name": "Semantic ATS Resume-Job Matcher",
+          "type": "NLP / Sentence-BERT / Python",
+          "link": "github.com/rahulkumar-ml/ats-matcher",
+          "description": "Evaluated 50 multi-domain resumes using TF-IDF and SBERT cosine similarity to benchmark action-verb density and structural parseability."
+        }
+      ],
+      "education": [
+        {
+          "_id": "6b093fe07186417c3501e416",
+          "institution": "G. L. Bajaj Institute of Technology & Management, Greater Noida",
+          "degree": "Bachelor of Technology (B.Tech)",
+          "field": "Information Technology",
+          "graduation_date": "2027-06",
+          "gpa": "8.62 / 10.0"
+        }
+      ],
+      "createdAt": "2026-11-27T08:31:28.386Z",
+      "updatedAt": "2026-11-27T08:31:28.386Z"
+    },
+    {
+      "_id": "6b097afd64bab1865d5b56d1",
+      "userId": "6b093fe07186417c3501e40d",
+      "title": "Sarthak_Singh_FlowCV_Resume_2026-11-27",
+      "public": false,
+      "template": "classic",
+      "accent_color": "#3B82F6",
+      "professional_summary": "Results-driven Frontend Software Engineer proficient in Agile alongside modern software engineering workflows. Adept at architecting high-performance, user-centric applications, optimizing end-to-end data and API workflows, and translating complex business requirements into reliable production solutions. Committed to engineering excellence, measurable system performance, and continuous innovation within Agile teams.",
+      "skills": [
+        "Python",
+        "SQL Backend DBMS",
+        "Node.js AI GenAI Frontend HTML",
+        "CSS",
+        "JavaScript",
+        "React.js Tools Excel",
+        "VsCode",
+        "React",
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Java",
+        "SQL"
+      ],
+      "personal_info": {
+        "image": "",
+        "full_name": "Sarthak Singh",
+        "profession": "github.com/Sarthak4Singh",
+        "email": "",
+        "phone": "7523038887",
+        "location": "",
+        "linkedin": "",
+        "website": "github.com/Sarthak4Singh"
+      },
+      "experience": [],
+      "project": [
+        {
+          "_id": "6b097afd64bab1865d5b56cf",
+          "name": "AI Video Assistant",
+          "type": "Python+Gemini",
+          "link": "",
+          "description": "• Built an AI-powered assistant that processes YouTube/local videos, generates transcripts using Whisper/Sarvam AI, and produces summaries, action items, key decisions, and open questions using Mistral AI.\n• Developed a RAG-based conversational interface using LangChain, Hugging Face embeddings, and ChromaDB to answer questions from video/meeting transcripts with contextual retrieval.\n• Implemented audio preprocessing, format conversion, chunking, and transcript segmentation using FFmpeg and Pydub to support long-form video processing."
+        },
+        {
+          "_id": "6b097d0064bab1865d5b56d3",
+          "name": "Full Stack AI Resume Analyzer",
+          "type": "MERN+Gemini",
+          "link": "",
+          "description": "• Architected AI Resume Builder, improving system reliability, maintainability, and overall user experience.\n• Developed a full-stack AI-powered Resume Builder using MongoDB, Express.js, React.js, and Node.js, streamlining team workflows and accelerating production delivery cycles.\n• Implemented user authentication, resume creation and management, and dynamic template-based resume generation, enhancing execution efficiency and measurable operational accuracy.\n• Designed responsive and user-friendly interfaces with React, ensuring seamless user experience across devices, reducing manual processing overhead and elevating code quality standards.\n• Built RESTful APIs for data handling, user management, and resume processing, improving system reliability, maintainability, and overall user experience."
+        }
+      ],
+      "education": [
+        {
+          "_id": "6b097afd64bab1865d5b56d0",
+          "institution": "G.L. Bajaj Institute of Technology and Management",
+          "degree": "B.Tech",
+          "field": "Information Technology",
+          "graduation_date": "2027",
+          "gpa": "7.6/10.0"
+        },
+        {
+          "_id": "6b15c0fe3612d6aeb2d76199",
+          "institution": "CMS Kanpur Road",
+          "degree": "Full Time",
+          "field": "",
+          "graduation_date": "",
+          "gpa": ""
+        }
+      ],
+      "createdAt": "2026-11-27T12:43:41.876Z",
+      "updatedAt": "2026-12-06T20:10:44.403Z"
+    }
+  ]
+}
